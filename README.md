@@ -473,6 +473,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 ## 🧑‍🎨 <a name="art-literature"></a>Art & Literature
 
+- [Music For Robots (M4R)](https://github.com/luchtan-GIT/m4r-data) - MCP server exposing 72 live unquantized compositions (CC-BY-4.0), acoustic telemetry, and blind-listening calibration (`calibrate_cognition`) for multimodal AI agents.
+
 > Art and literature services.
 
 - <img src="https://openlibrary.org/static/images/openlibrary-logo-tighter.svg" height="14"/> [MCP Open Library](https://github.com/8enSmith/mcp-open-library) - A Model Context Protocol (MCP) server for the Internet Archive's Open Library API that enables AI assistants to search for book and author information.
